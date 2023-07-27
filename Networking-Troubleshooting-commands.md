@@ -90,6 +90,7 @@ The usage of this command is to know the number of hops between the source and d
 This stand for **"name server lookup"**.This command used to obtain dns server name and ip address.
 
 **nslookup domain name**
+
 ![nslookup server](https://github.com/aakashraajkumar/Internet-Protocol-task1/assets/73184652/bf5d4e4c-70fa-4720-b973-a8de08ec8a5e)
 
 **nslookup type parameter with domain name**
@@ -135,6 +136,7 @@ This command displays connection for any of the protocols suchh TCP,IPv6,IPv4,UD
 ![netstat -p](https://github.com/aakashraajkumar/Internet-Protocol-task1/assets/73184652/4b0b569c-b61a-4635-b4db-2349a19acad5)
 
 # arp
+**arp -a**
 This command displays arp cache. This cache has mapping of Ip address with respect to their MAC addresses.
 
 ![arp -a](https://github.com/aakashraajkumar/Internet-Protocol-task1/assets/73184652/239f28d0-dccb-4bc3-8632-9b0716ae386b)
